@@ -18,7 +18,7 @@ or
     sudo add-apt-repository -y ppa:canonical-qt5-edgers/qt5-proper # for Qt5
     sudo add-apt-repository -y ppa:ubuntu-sdk-team/ppa # for Qt5
     sudo apt-get update
-    sudo apt-get install -qq ubuntu-sdk libc6:i386 libgstreamer-plugins-base0.10 libgstreamer-plugins- base0.10-dev 
+    sudo apt-get install -qq ubuntu-sdk libc6:i386 libgstreamer-plugins-base0.10 libgstreamer-plugins-base0.10-dev 
 
 ### Generate translations
 
