@@ -1,1 +1,3 @@
 Welcome to the CuteMarkEd wiki!
+
+* [[Build instructions]]
