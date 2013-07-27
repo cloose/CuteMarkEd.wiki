@@ -1,6 +1,4 @@
-## Ubuntu
-
-### Get the sources
+## Get the sources
 
 Clone the CuteMarkEd repository including all submodules
 
@@ -12,6 +10,10 @@ or
     cd CuteMarkEd
     git submodule init 
     git submodule update
+
+## Ubuntu
+
+Tested with Ubuntu 12.04 LTS.
 
 ### Install dependencies
 
