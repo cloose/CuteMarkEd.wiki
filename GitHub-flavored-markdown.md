@@ -1,3 +1,5 @@
+<kbd>Ctrl</kbd>
+
 ``` ruby
 require 'redcarpet'
 markdown = Redcarpet.new("Hello World!")
