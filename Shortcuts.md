@@ -1,4 +1,4 @@
-## Application
+### Application
 
 | Action | Windows | Linux |
 | ------ | ------- | ----- |
