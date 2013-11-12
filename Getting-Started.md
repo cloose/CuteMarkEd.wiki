@@ -1,3 +1,8 @@
-Opening Files
+### Opening Files
 
-[[Table of Contents|User-Manual]]
+**File > Open**
+
+**File > Recent Files**
+
+[[Table of Contents|User-Manual]]  
+[[Shortcuts|Shortcuts]]
