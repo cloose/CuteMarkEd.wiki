@@ -12,3 +12,14 @@ CuteMarkEd is an easy to use editor for the popular [Markdown][b] markup languag
 
 [[Table of Contents|User-Manual]]  
 [[Getting Started|Getting-Started]]
+
+### What´s the point?
+
+You may ask yourself, why you should reduce to *simple things* when you have more advanced ones. Depending on the view there are different answers.
+
+ - By writing I have my hands on the keyboard, symbols for formatting are directly accessible. I can *simply type them*. No mouse or special key sequence required. This speeds up writing dramatically.
+
+ - The generated text is *plain text*. No control commands confuse a program where I want to import my text. Possibly the notation is not comparable to the way CuteMarkEd does. But I can transfer my texts to anywhere I want them to be. Markdown can be transferred into desired formatting simply by *search and replace* in a different application.
+
+
+    By this, you can easily exchange data across borders of operating systems and application restrictions. Plain text is the oldest ever and with large probability it will still work, when several *dialects* like HTML, RTF, XML and others are no more in use in the current form. Remarkably,  that the last ones are based on plain text, simply expanded with individual formatting codes for *interpreted displaying*.
