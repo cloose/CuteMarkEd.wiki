@@ -26,15 +26,17 @@
 | Find Next   | <kbd>F3</kbd> | <kbd>F3</kbd> | <kbd>F3</kbd> |
 | Find Previous   | <kbd>Shift</kbd>+<kbd>F3</kbd> | <kbd>Shift</kbd>+<kbd>F3</kbd> | <kbd>Shift</kbd>+<kbd>F3</kbd> | 
 
-### Styles
+### Display
 | Action  | Windows | Linux | Mac OS X |
 | ------- | ------- | ----- | -------- |
-| Default    | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>Ctrl</kbd>+<kbd>1</kbd> | 
-| Github    | <kbd>Ctrl</kbd>+<kbd>2</kbd> | <kbd>Ctrl</kbd>+<kbd>2</kbd> | <kbd>Ctrl</kbd>+<kbd>2</kbd> |
-| Solarized Light | <kbd>Ctrl</kbd>+<kbd>3</kbd> | <kbd>Ctrl</kbd>+<kbd>3</kbd> | <kbd>Ctrl</kbd>+<kbd>3</kbd> |
-| Solarized Dark  | <kbd>Ctrl</kbd>+<kbd>4</kbd> | <kbd>Ctrl</kbd>+<kbd>4</kbd> | <kbd>Ctrl</kbd>+<kbd>4</kbd> |
-| Clearness | <kbd>Ctrl</kbd>+<kbd>5</kbd> | <kbd>Ctrl</kbd>+<kbd>5</kbd> | <kbd>Ctrl</kbd>+<kbd>5</kbd> |
-| Clearness Dark | <kbd>Ctrl</kbd>+<kbd>6</kbd> | <kbd>Ctrl</kbd>+<kbd>6</kbd> | <kbd>Ctrl</kbd>+<kbd>6</kbd> |
-| Byword Dark  | <kbd>Ctrl</kbd>+<kbd>7</kbd> | <kbd>Ctrl</kbd>+<kbd>7</kbd> | <kbd>Ctrl</kbd>+<kbd>7</kbd> |
+| Toggle Preview (HTML on/off)    | <kbd>F5</kbd> | <kbd>F5</kbd> | <kbd>F5</kbd> | 
+| Toggle Full Screen | <kbd>F11</kbd> | <kbd>F11</kbd> | <kbd>F11</kbd> | 
+| Style: Default    | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>Ctrl</kbd>+<kbd>1</kbd> | 
+| Style: Github    | <kbd>Ctrl</kbd>+<kbd>2</kbd> | <kbd>Ctrl</kbd>+<kbd>2</kbd> | <kbd>Ctrl</kbd>+<kbd>2</kbd> |
+| Style: Solarized Light | <kbd>Ctrl</kbd>+<kbd>3</kbd> | <kbd>Ctrl</kbd>+<kbd>3</kbd> | <kbd>Ctrl</kbd>+<kbd>3</kbd> |
+| Style: Solarized Dark  | <kbd>Ctrl</kbd>+<kbd>4</kbd> | <kbd>Ctrl</kbd>+<kbd>4</kbd> | <kbd>Ctrl</kbd>+<kbd>4</kbd> |
+| Style: Clearness | <kbd>Ctrl</kbd>+<kbd>5</kbd> | <kbd>Ctrl</kbd>+<kbd>5</kbd> | <kbd>Ctrl</kbd>+<kbd>5</kbd> |
+| Style: Clearness Dark | <kbd>Ctrl</kbd>+<kbd>6</kbd> | <kbd>Ctrl</kbd>+<kbd>6</kbd> | <kbd>Ctrl</kbd>+<kbd>6</kbd> |
+| Style: Byword Dark  | <kbd>Ctrl</kbd>+<kbd>7</kbd> | <kbd>Ctrl</kbd>+<kbd>7</kbd> | <kbd>Ctrl</kbd>+<kbd>7</kbd> |
 
 [[Table of Contents|User-Manual]]
