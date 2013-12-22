@@ -123,7 +123,7 @@ CuteMarkEd is a simple text editor, therefore you can type *real HTML* into your
 
 ### Extensions
 
-In *Extra &rarr; Markdown Extensions & rarr; …* you find some optional translations of markdown into HTML (and PDF, if you want). Please note, that not all themes do support all extensions. This is not a limitation of CuteMarkEd, but by the theme. The following sample area includes some of these extensions, try by yourself.
+In *Extra &rarr; Markdown Extensions &rarr; …* you find some optional translations of markdown into HTML (and PDF, if you want). Please note, that not all themes do support all extensions. This is not a limitation of CuteMarkEd, but by the theme. The following sample area includes some of these extensions, try by yourself.
 
 
 #### Samples
