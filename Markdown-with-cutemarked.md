@@ -67,6 +67,65 @@ Separating lines will be generated with three or more asterix `***` in a line.
 
 
 
+
+### Text Formatting
+
+The basic elements of [standard markdown][a] within a paragraph are **bold**, *italics*, ***bold italics***, ~~~strike-through~~~ and `as code`.
+
+**Line breaks within paragraphs** without trailing paragraph spacing    
+are created with a few spaces at the end of a line before pressing <kbd>&#x23ce;</kbd>.
+Without the spaces at the end CuteMarkEd will take all lines together in one paragraph without line break. This line break (because of the spaces) is created with line spacing. *True paragraphs* have a little more spacing usually.
+
+
+> CuteMarkEd will export *one* `<br>` as line break.
+
+### Hyperlinks
+
+There are several options for creating **hyperlinks**.
+
+`[text](address "title")`
+
+The text in square brackets will be linked to the address in round brackets. There you may add an optional title in quotation marks, that is shown as pop-up in modern browsers. 
+
+`[text][reference]`   
+plus anywhere else in a single line   
+`[reference]: address "title"`
+
+The square brackets twice connect the link text to a reference *anywhere* in the document. This is useful for using one address in more than one link. The reference line will not appear in the resulting document, the link will behave similar to the first described option.
+
+`text[^unique-id]`     
+plus anywhere else in a single line     
+`[^unique-id]: footnote`
+
+The *Caret* generates a special reference at the end of the document, well known as *footnote* in a usual (paper based) document. CuteMarkEd will translate this into a linked number, leading to the footnote at the bottom, and a backlink to the number. You should use a *self explaining unique id* as footnote links. CuteMarkEd will replace all footnote links with sequential numbering.
+
+> Currently, the footnote linking is not supported in the preview window of CuteMarkEd.
+
+### Pictures and Images
+
+`![alternative description](link to image "title description")`
+
+Including images is similar to hyperlinks. The little difference is a leading exclamation mark. The text in square brackets is used in browsers, where image display is deactivated. The *link to image* is the address, where the image is stored.
+
+> Images are used *as is*. This means, that there is no scaling option. Depending to your requirements you have to scale the used images before storing to a suitable size or you have to add suitable css styles for sizing the images.
+
+### Address Hiding
+
+If you type an email address into your document, CuteMarkEd will translate it into a coded area. This will hamper address spiders their work. `name@domain.tld` becomes
+
+~~~
+<a href="&#109;&#x61;&#105;&#108;&#116;&#111;&#58;&#x6e;&#97;&#109;&#x65;&#x40;&#100;&#x6f;&#109;&#x61;&#105;&#110;&#46;&#116;&#x6c;&#100;">&#110;&#x61;&#109;&#101;&#64;&#x64;&#x6f;&#109;&#97;&#105;&#110;&#x2e;&#x74;&#108;&#100;</a>
+~~~
+
+### Standard HTML
+
+CuteMarkEd is a simple text editor, therefore you can type *real HTML* into your document. If it is valid code, it will be used as expected, in preview and resulting HTML pages. There is no validation of it. If your added formatting commands are not correct, this may line up in unexpected results.
+
+### Extensions
+
+In *Extra &rarr; Markdown Extensions & rarr; …* you find some optional translations of markdown into HTML (and PDF, if you want). Please note, that not all themes do support all extensions. This is not a limitation of CuteMarkEd, but by the theme. The following sample area includes some of these extensions, try by yourself.
+
+
 #### Samples
 
 Because of GitHub markdown limitations, it is not possible to display the markdown translations of CuteMarkEd correctly. To give you a complete impression of the above descriptions, copy the following code into the edit window of CuteMarkEd and step through the different themes (<kbd>STRG</kbd><kbd>1</kbd> … <kbd>STRG</kbd><kbd>6</kbd>) or *Extra &rarr; Styles &rarr; …* .
@@ -116,5 +175,28 @@ The definition
 
 ***
 
-~~~
+**bold**
 
+*italics*
+  
+***bold & italics***
+  
+~~strike-through~~
+
+`inline code`
+
+<span style="font-size:2em">translated html</span>
+
+<!-- Smarty Pants -->
+
+--  or --- or ``text'' or "text" or ...
+
+[John Gruber][x] and *WYSIWYG*[^1]
+
+![Screenshot CuteMarkEd](https://github.com/cloose/CuteMarkEd/raw/master/images/screenshot_06.png "Screenshot")
+
+[^1]: [What you see is what you get](http://en.wikipedia.org/wiki/Wysiwyg "Background information from Wikipedia") 
+
+[x]: http://daringfireball.net/projects/markdown/ "Project Page of John Gruber"
+
+~~~
