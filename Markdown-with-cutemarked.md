@@ -1,3 +1,5 @@
+[[Table of Contents|User-Manual]]  
+
 The basic rules where still noted in the introduction. The elements for a fast and successful start into the world of markdown are explained in the following chapter. Beyond that, CuteMarkED offers some extensions, allowing more complex HTML results. These enhancements are not part of the *basic vocabulary* by [Gruber][a], but they are supported by other markdown editors more or less too.
 
 > First, the options are described, examples follow at the end of each section.
@@ -200,3 +202,4 @@ The definition
 [x]: http://daringfireball.net/projects/markdown/ "Project Page of John Gruber"
 
 ~~~
+[[Table of Contents|User-Manual]]  
