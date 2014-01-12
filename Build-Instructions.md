@@ -14,6 +14,7 @@ or
 ## Ubuntu
 
 Tested with Ubuntu 12.04 LTS.
+Tested with ArchLinux.
 
 ### Install dependencies
 
@@ -31,6 +32,10 @@ Tested with Ubuntu 12.04 LTS.
 
 We need to also compile the discount project because Ubuntu has only packages for version 2.1.5 at the moment.
 
-    cd discount && ./configure.sh && make && sudo make install ; cd ..
+    pushd .
+    cd discount && ./configure.sh && make && sudo make install ;
+    popd
     qmake CuteMarkEd.pro
     make
+
+In case of develop branch, the discount has moved to 3rdparty, so the cd command has to be changed.
