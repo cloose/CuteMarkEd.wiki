@@ -33,9 +33,7 @@ Tested with ArchLinux.
 We need to also compile the discount project because Ubuntu has only packages for version 2.1.5 at the moment.
 
     pushd .
-    cd discount && ./configure.sh && make && sudo make install ;
+    cd 3rdparty/discount && ./configure.sh --enable-all-features --with-fenced-code && make && sudo make install ;
     popd
     qmake CuteMarkEd.pro
     make
-
-In case of develop branch, the discount has moved to 3rdparty, so the cd command has to be changed.
