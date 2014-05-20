@@ -1,3 +1,8 @@
+## Binary packages
+
+For some Linux distributions there are already up-to-date binary packages available:
+[[Installation on Linux]]
+
 ## Get the sources
 
 Clone the CuteMarkEd repository including all submodules
