@@ -1,3 +1,5 @@
+Please check these links and ensure that the packagers are trustworthy **before** the installation of any binary packages.
+
 ## Arch Linux (AUR)
 
 https://aur.archlinux.org/packages/cutemarked/
