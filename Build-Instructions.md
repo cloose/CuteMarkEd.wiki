@@ -37,3 +37,7 @@ We need to also compile the discount project because Ubuntu has only packages fo
     popd
     qmake CuteMarkEd.pro
     make
+
+## Linux Mint
+
+See the following blog post for instruction how to install CuteMarkEd on Linux Mint 15: http://bakedroy-note.blogspot.com/2013/11/installing-cutemarked-on-linux-mint-15.html?_sm_au_=i6HrqqNN4lf16S7s
