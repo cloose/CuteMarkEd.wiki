@@ -76,7 +76,7 @@ If you what, you can create a DEB-Package und install it with
     echo "A Qt-based Markdown editor with live HTML preview and syntax highlighting of markdown document." > description-pak
     sudo checkinstall --requires "libqt5webkit5, libmarkdown2, libhunspell-1.3-0, discount"
 
-After than, create a symbolic link for the programm
+After that, create a symbolic link for the programm
 
     sudo ln -s /usr/lib/x86_64-linux-gnu/qt5/bin/cutemarked /usr/local/bin/
 
