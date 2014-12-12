@@ -17,23 +17,24 @@ or
     git submodule update
 
 ## Ubuntu
+### Ubuntu 12.04
 
 Tested with Ubuntu 12.04 LTS.
 Tested with ArchLinux.
 
-### Install dependencies
+#### Install dependencies
 
     sudo add-apt-repository -y ppa:canonical-qt5-edgers/qt5-proper # for Qt5
     sudo add-apt-repository -y ppa:ubuntu-sdk-team/ppa # for Qt5
     sudo apt-get update
     sudo apt-get install -qq ubuntu-sdk libc6:i386 libgstreamer-plugins-base0.10 libgstreamer-plugins-base0.10-dev 
 
-### Generate translations
+#### Generate translations
 
     lrelease app/translations/cutemarked_de.ts -qm app/translations/cutemarked_de.qm
     lrelease app/translations/cutemarked_cs.ts -qm app/translations/cutemarked_cs.qm
 
-### Compile
+#### Compile
 
 We need to also compile the discount project because Ubuntu has only packages for version 2.1.5 at the moment.
 
@@ -42,6 +43,48 @@ We need to also compile the discount project because Ubuntu has only packages fo
     popd
     qmake CuteMarkEd.pro
     make
+
+### Ubuntu 14.04
+
+Tested with Ubuntu 14.04 and Mint 17.
+
+#### Install Build-Tools
+
+Checkinstall is optional. Is only needed for building a DEB-Package.
+
+    sudo apt-get install build-essential checkinstall
+
+#### Install dependencies
+
+    sudo apt-get install libqt5webkit5-dev qttools5-dev-tools qt5-default \
+                         discount libmarkdown2-dev libhunspell-dev
+
+#### Generate translations
+
+    lrelease app/translations/cutemarked_de.ts -qm app/translations/cutemarked_de.qm
+    lrelease app/translations/cutemarked_cs.ts -qm app/translations/cutemarked_cs.qm
+
+#### Compile
+
+    qmake CuteMarkEd.pro
+    make
+
+#### Create und install DEB-Package
+
+If you what, you can create a DEB-Package und install it with 
+
+    echo "A Qt-based Markdown editor with live HTML preview and syntax highlighting of markdown document." > description-pak
+    sudo checkinstall --requires "libqt5webkit5, libmarkdown2, libhunspell-1.3-0, discount"
+
+After than, create a symbolic link for the programm
+
+    sudo ln -s /usr/lib/x86_64-linux-gnu/qt5/bin/cutemarked /usr/local/bin/
+
+and install the icon
+
+    sudo mkdir -p /usr/local/share/icons
+    sudo cp app/icons/app-icon-128.svg /usr/local/share/icons/cutemarked.svg
+
 
 ## Linux Mint
 
