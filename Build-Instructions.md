@@ -1,3 +1,12 @@
+## Table of Contents
+
+* [Binary packages](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#binary-packages)
+* [Get the sources](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#get-the-sources)
+* [Ubuntu](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#ubuntu)
+    * [Ubuntu 12.04](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#ubuntu-1204)
+    * [Ubuntu 14.04](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#ubuntu-1404)
+* [Linux Mint](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#linux-mint)
+
 ## Binary packages
 
 For some Linux distributions there are already up-to-date binary packages available:
