@@ -6,6 +6,7 @@
     * [Ubuntu 12.04](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#ubuntu-1204)
     * [Ubuntu 14.04](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#ubuntu-1404)
 * [Linux Mint](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#linux-mint)
+* [Mac OS X](https://github.com/cloose/CuteMarkEd/wiki/Build-Instructions#mac-os-x)
 
 ## Binary packages
 
@@ -98,3 +99,26 @@ and install the icon
 ## Linux Mint
 
 See the following blog post for instruction how to install CuteMarkEd on Linux Mint 15: http://bakedroy-note.blogspot.com/2013/11/installing-cutemarked-on-linux-mint-15.html?_sm_au_=i6HrqqNN4lf16S7s
+
+### Mac OS X
+
+Tested with Mac  OS X Yosemite.
+
+#### Install dependencies
+
+    brew install discount
+    brew install hunspell
+
+#### Generate translations
+
+    lrelease app/translations/cutemarked_de.ts -qm app/translations/cutemarked_de.qm
+    lrelease app/translations/cutemarked_cs.ts -qm app/translations/cutemarked_cs.qm
+
+#### Compile
+
+    qmake CuteMarkEd.pro
+    make
+
+#### Run
+
+Goto app directory and double click cutemarked.app to run.
