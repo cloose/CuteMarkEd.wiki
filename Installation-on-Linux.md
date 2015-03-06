@@ -1,24 +1,29 @@
-Please check these links and ensure that the packagers are trustworthy **before** the installation of any binary packages.
+:warning: Please check these links and ensure that the packagers are trustworthy **before** the installation of any binary packages.
 
 ## Arch Linux (AUR)
 
-https://aur.archlinux.org/packages/cutemarked/
+https://aur.archlinux.org/packages/cutemarked/  
+https://aur.archlinux.org/packages/cutemarked-git/
 
-## Fedora 19
+## Mageia 5
+
+A binary package (RPM) of CuteMarkEd will be included in the Mageia 5 release. [Mageia App Db Entry](http://mageia.madb.org/rpm/show/release/cauldron/name/cutemarked-0.10.1-4.mga5.i586.rpm/source/0/arch/i586/t_media/3)
+
+## Fedora 20
 
 as root
 
     > cd /etc/yum.repos.d
-    > wget download.opensuse.org/repositories/home:/cloose1974/Fedora_19/home:cloose1974.repo
+    > wget download.opensuse.org/repositories/home:/cloose1974/Fedora_20/home:cloose1974.repo
     > yum install cutemarked
 
-## openSUSE 12.3
+## Fedora 21
 
 as root
- 
-    > zypper addrepo http://http://download.opensuse.org/repositories/home:/cloose1974/openSUSE_12.3/home:cloose1974.repo
-    > zypper refresh
-    > zypper install cutemarked
+
+    > cd /etc/yum.repos.d
+    > wget download.opensuse.org/repositories/home:/cloose1974/Fedora_21/home:cloose1974.repo
+    > yum install cutemarked
 
 ## openSUSE 13.1
 
