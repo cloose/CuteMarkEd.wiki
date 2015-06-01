@@ -32,3 +32,17 @@ as root
     > zypper addrepo http://http://download.opensuse.org/repositories/home:/cloose1974/openSUSE_13.1/home:cloose1974.repo
     > zypper refresh
     > zypper install cutemarked
+
+## Gentoo and based
+
+first, install Layman with Git support (USE="git")
+
+   > emerge layman
+
+then, add jorgicio overlay
+
+   > layman -a jorgicio
+
+then, install cutemarked. It automatically resolves dependencies:
+
+   > emerge cutemarked
