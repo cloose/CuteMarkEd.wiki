@@ -37,12 +37,12 @@ as root
 
 first, install Layman with Git support (USE="git")
 
-   > emerge layman
+    > emerge layman
 
 then, add jorgicio overlay
 
-   > layman -a jorgicio
+    > layman -a jorgicio
 
 then, install cutemarked. It automatically resolves dependencies:
 
-   > emerge cutemarked
+    > emerge cutemarked
