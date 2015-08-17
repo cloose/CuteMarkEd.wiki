@@ -93,7 +93,7 @@ After that, create a symbolic link for the programm
 and install the icon
 
     sudo mkdir -p /usr/local/share/icons
-    sudo cp app/icons/app-icon-128.svg /usr/local/share/icons/cutemarked.svg
+    sudo cp app/icons/scalable/cutemarked.svg /usr/local/share/icons/cutemarked.svg
 
 
 ## Linux Mint
