@@ -95,6 +95,11 @@ and install the icon
     sudo mkdir -p /usr/local/share/icons
     sudo cp app/icons/scalable/cutemarked.svg /usr/local/share/icons/cutemarked.svg
 
+#### Install Qt5 plugin for fctix
+
+If you use [fctix](https://fcitx-im.org/wiki/Fcitx) as input method framework, please make sure that you also install the Qt5 plugin for it.
+
+    sudo apt-get install fcitx-libs-qt5
 
 ## Linux Mint
 
